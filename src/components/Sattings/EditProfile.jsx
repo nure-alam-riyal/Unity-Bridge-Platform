@@ -78,7 +78,7 @@ export default function EditProfile() {
      
       // single image hosting trigger using custom hook/function
       const hostedUrl = await useImage(file);
-    
+    console.log(hostedUrl)
       if (hostedUrl) {
     setImg(hostedUrl)
         message.success({ content: 'Profile photo hosted successfully!', key: 'profileUpload', duration: 2 });
@@ -102,6 +102,7 @@ export default function EditProfile() {
       image: img || initialFormValues.image
     };
 
+    console.log(submissionPayload)
     console.log("Submitting Profile Data:", submissionPayload);
 
     try {

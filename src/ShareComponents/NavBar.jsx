@@ -85,13 +85,13 @@ const NavBar = () => {
             <div className="dropdown dropdown-end">
               <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar border-2 border-emerald-500 p-0.5">
                 <div className="w-9 rounded-full bg-slate-200">
-                  {image ? (
-                    <img src={image} alt={userName} />
-                  ) : (
+                  {/* {image ? ( */}
+                    <img src={image||"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150"} alt={userName} />
+                  {/* ) : ( */}
                     <div className="w-full h-full flex items-center justify-center font-bold text-emerald-600 bg-emerald-50">
                       {userName?.charAt(0).toUpperCase()}
                     </div>
-                  )}
+                  {/* )} */}
                 </div>
               </div>
               

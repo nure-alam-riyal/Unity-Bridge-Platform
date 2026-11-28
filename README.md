@@ -185,6 +185,12 @@ The application uses Axios for API calls with:
 - **React Query** - Server state (projects, donations, user data)
 - **Local State** - Component-level state with React hooks
 
+## 🏗️ Inventory and E-Commerce Architecture
+
+See the [System Architecture and Data-Flow Diagrams](./docs/inventory-ecommerce-architecture.md)
+for the proposed Inventory and E-Commerce modules, including implementation
+status and recommended order, stock, and payment flows.
+
 ## 🎨 Styling
 
 The project uses:
