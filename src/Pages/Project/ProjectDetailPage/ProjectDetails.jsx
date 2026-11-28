@@ -153,7 +153,7 @@ export default function ProjectDetails({ visible, onClose, projectData }) {
         <div className="space-y-6">
           
           {/* FUEL THE IMPACT DONATION CARD */}
-          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-md relative overflow-hidden">
+          {/* <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-md relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-1 bg-[#0D623B]" />
             <h3 className="text-base font-bold text-slate-900 mb-0.5">Fuel the Impact</h3>
             <p className="text-[11px] text-slate-400 mb-4">Administered safely by: <strong>{projectData.ngoName}</strong></p>
@@ -202,7 +202,12 @@ export default function ProjectDetails({ visible, onClose, projectData }) {
             <div className="text-center text-[10px] text-slate-400 flex items-center justify-center gap-1">
               <CheckCircleOutlined className="text-emerald-500" /> Secure SSL Encrypted Connection
             </div>
-          </div>
+          </div> */}
+
+
+
+
+
 
           {/* VOLUNTEER ROLES CARD GENERATED FROM DATASET REQUIRED SKILLS */}
           <div className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
